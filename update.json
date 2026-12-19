@@ -1,7 +1,7 @@
 {
-  "version": "0.1.7-pilot",
+  "version": "0.1.8-pilot",
   "url": "https://raw.githubusercontent.com/menglingshao669-del/manju-studio-updates/main/app.zip.b64",
-  "sha256": "6b42779d2bc7dd124249a8168283067fdba8b9b32267d47638de9de99882b9db",
+  "sha256": "e62d4a5eab0d7edb84aaf50e8d85f366b217255a2e65a29f8a9dad3bc260b34e",
   "encoding": "base64",
-  "notes": "0.1.7：底部常驻打开成片/文件夹按钮，跑完自动打开成片并复制到桌面漫剧成片文件夹；定妆锚点真正生成并注入首帧参考图，强化禁字母与固定配音。"
+  "notes": "0.1.8：更新按钮移到窗口右上角，永远看得见，有新版变琥珀色点一次更新；右栏改可滚动不再切掉内容。含0.1.7全部改进：底部打开成片、桌面成片副本、定妆参考注入。"
 }
