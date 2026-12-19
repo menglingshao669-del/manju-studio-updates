@@ -1,7 +1,7 @@
 {
   "version": "0.1.7-pilot",
   "url": "https://raw.githubusercontent.com/menglingshao669-del/manju-studio-updates/main/app.zip.b64",
-  "sha256": "b47dac813bb61243623c72e8e58bbbd539a5a1628588419eb4dd0e3cb8c89acd",
+  "sha256": "6b42779d2bc7dd124249a8168283067fdba8b9b32267d47638de9de99882b9db",
   "encoding": "base64",
   "notes": "0.1.7：底部常驻打开成片/文件夹按钮，跑完自动打开成片并复制到桌面漫剧成片文件夹；定妆锚点真正生成并注入首帧参考图，强化禁字母与固定配音。"
 }
