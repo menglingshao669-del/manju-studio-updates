@@ -1,0 +1,7 @@
+{
+  "version": "0.1.6-pilot",
+  "url": "https://raw.githubusercontent.com/menglingshao669-del/manju-studio-updates/main/app.zip.b64",
+  "sha256": "fffa285833b850e73cd54ddf1a12b3b5da58cebc99c84ebd5759fda6f280532a",
+  "encoding": "base64",
+  "notes": "0.1.6：默认配好公开更新仓库，启动后台静默检查更新，有新版在右下角醒目提示并可一键更新；更新包支持 base64 清单。注意：0.1.6 本身需手动装这一次，之后版本自动更新。"
+}
